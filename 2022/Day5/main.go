@@ -5,7 +5,7 @@ import (
 	"strings"
 
 	"github.com/noseglid/advent-of-code/util"
-	"golang.org/x/exp/slices"
+	"slices"
 )
 
 type stack struct {

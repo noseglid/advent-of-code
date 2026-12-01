@@ -4,7 +4,6 @@ import (
 	"fmt"
 
 	"github.com/noseglid/advent-of-code/util"
-	"golang.org/x/exp/constraints"
 )
 
 func nbefore(list []int, n int) int {
@@ -55,7 +54,7 @@ func galaxies(grid [][]rune) []util.Point {
 	return r
 }
 
-func abs[T constraints.Integer](t T) T {
+func abs[T util.Integer](t T) T {
 	if t < 0 {
 		return -t
 	}

@@ -1,9 +1,8 @@
 package util
 
 import (
+	"cmp"
 	"math"
-
-	"golang.org/x/exp/constraints"
 )
 
 func Factorial(i int) int {
@@ -90,14 +89,14 @@ func permInt(a []int, f func([]int), i int) {
 	}
 }
 
-func Absolute[T constraints.Integer | constraints.Float](i T) T {
+func Absolute[T Integer | Float](i T) T {
 	if i < 0 {
 		return -i
 	}
 	return i
 }
 
-func Min[T constraints.Integer | constraints.Float](i T, j ...T) T {
+func Min[T Integer | Float](i T, j ...T) T {
 	min := i
 	for _, t := range j {
 		if t < min {
@@ -107,7 +106,7 @@ func Min[T constraints.Integer | constraints.Float](i T, j ...T) T {
 	return min
 }
 
-func Max[T constraints.Ordered](j ...T) T {
+func Max[T cmp.Ordered](j ...T) T {
 	max := j[0]
 	for _, t := range j {
 		if t > max {

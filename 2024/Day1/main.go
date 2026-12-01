@@ -5,10 +5,9 @@ import (
 	"sort"
 
 	"github.com/noseglid/advent-of-code/util"
-	"golang.org/x/exp/constraints"
 )
 
-func abs[T constraints.Integer](a, b T) T {
+func abs[T util.Integer](a, b T) T {
 	if a > b {
 		return a - b
 	}
